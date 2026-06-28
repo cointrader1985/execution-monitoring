@@ -41,4 +41,23 @@ signed = wallet.sign_transaction(
 
 while queue:
     print(
-      
+        queue.popleft()
+    )
+
+print(
+    wallet.address
+)
+
+print(
+    provider.is_connected()
+)
+
+print(
+    len(
+        signed.raw_transaction.hex()
+    )
+)
+
+print(
+    "Finished"
+)
